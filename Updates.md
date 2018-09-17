@@ -1,5 +1,3 @@
-## Updates
-
 > 2018-09-16
 * __Release: 0.2.0__
 * global 함수/변수 접근자 변경: _$global$_ -> _global::_
