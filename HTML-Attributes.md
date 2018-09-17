@@ -8,7 +8,7 @@
 * _ng-hk-prevent_: [Event.preventDefault](https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault) 설정 __(No Assignment Operator)__
 * _ng-hk-stop_: [Event.stopPropagatoin](https://developer.mozilla.org/en-US/docs/Web/API/Event/stopPropagation) 설정 __(No Assignment Operator)__
 * _ng-hk-close_ : 단축키에 연결된 함수가 종료된 후에 마지막으로 실행되는 함수.
-* _ng-hk-close-args : _ng-hk-close_ 에 정의된 함수의 파라미터.
+* _ng-hk-close-args_ : _ng-hk-close_ 에 정의된 함수의 파라미터.
 
 > __html__
 ```
