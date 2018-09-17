@@ -9,4 +9,3 @@
 * [기타 지원](https://github.com/parkjunhong/open-commons-nghotkey/wiki/%EA%B8%B0%ED%83%80-%EC%A7%80%EC%9B%90)
 * [Updates](https://github.com/parkjunhong/open-commons-nghotkey/wiki/Updates)
 * [How To Use](https://github.com/parkjunhong/open-commons-nghotkey/wiki/How-To-Use)
-* [Readme.md](https://github.com/parkjunhong/open-commons-nghotkey/blob/master/README.md)
