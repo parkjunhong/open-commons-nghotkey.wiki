@@ -1,0 +1,1 @@
+Angularjs directive is so useful.
