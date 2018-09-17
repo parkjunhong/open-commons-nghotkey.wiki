@@ -1,1 +1,1 @@
-Angularjs directive is so useful.
+fafanmama@naver.com says "Angularjs directive is so useful from "
