@@ -1,6 +1,6 @@
 * [Home](https://github.com/parkjunhong/open-commons-nghotkey/wiki)
 * [Attributes](https://github.com/parkjunhong/open-commons-nghotkey/wiki/HTML-Attributes)
-  - [ng-hotkey (directive 선언)](https://github.com/parkjunhong/open-commons-nghotkey/wiki/ng-hotkey-(directive-%EC%84%A0%EC%96%B8))
+  - [ng-hotkey](https://github.com/parkjunhong/open-commons-nghotkey/wiki/ng-hotkey-(directive-%EC%84%A0%EC%96%B8))
   - [ng-hk-def](https://github.com/parkjunhong/open-commons-nghotkey/wiki/ng-hk-def--(%EB%8B%A8%EC%B6%95%ED%82%A4-%EC%A0%95%EC%9D%98))
   - [ng-hk-args ](https://github.com/parkjunhong/open-commons-nghotkey/wiki/ng-hk-args-(%ED%95%A8%EC%88%98-%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0-%EC%A0%95%EC%9D%98))
   - [ng-hk-close](https://github.com/parkjunhong/open-commons-nghotkey/wiki/ng-hk-close-(%EB%A7%88%EB%AC%B4%EB%A6%AC-%ED%95%A8%EC%88%98-%EC%A0%95%EC%9D%98))
