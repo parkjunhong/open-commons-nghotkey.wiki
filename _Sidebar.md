@@ -1,4 +1,3 @@
-* [Title](https://github.com/parkjunhong/open-commons-nghotkey/wiki/NgHotkey)
 * [Html Attributes](https://github.com/parkjunhong/open-commons-nghotkey/wiki/HTML-Attributes)
   - [ng-hotkey (directive 선언)](https://github.com/parkjunhong/open-commons-nghotkey/wiki/ng-hotkey-(directive-%EC%84%A0%EC%96%B8))
   - [ng-hk-def (단축키 정의)](https://github.com/parkjunhong/open-commons-nghotkey/wiki/ng-hk-def--(%EB%8B%A8%EC%B6%95%ED%82%A4-%EC%A0%95%EC%9D%98))
