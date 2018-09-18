@@ -7,7 +7,7 @@
 <ANY
     ...
     ng-hotkey
-    ng-hk-close-args = 'param1, "param2", [param3, "param4", [param5, "param6"], "param8"]'
+    ng-hk-close-args = 'param1, "param2", [param3, ["param4"], "param5"]'
     ...
 >
 ```    
