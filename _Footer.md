@@ -1,1 +1,1 @@
-fafanmama@naver.com says "Angularjs directive is so useful from "
+fafanmama@naver.com says "Angularjs directive is so useful!"
